@@ -1,5 +1,6 @@
-import { Link, router } from "expo-router";
-import { Button, StyleSheet, Text, View } from "react-native";
+import { Link } from "expo-router";
+import { StyleSheet, Text, View } from "react-native";
+
 
 export default function Index() {
   return (
@@ -57,10 +58,17 @@ export default function Index() {
         <Link href="/flexbox/ex12" style={styles.link}>
           <Text style={styles.linkText}>Ex12</Text>
         </Link>
-      </View>
 
+         <Link href="/resort" style={styles.link}>
+          <Text style={styles.linkText}>resort</Text>
+        </Link>
+      </View>
+  
     </View>
+   
+
   );
+  
 }
 
 
@@ -90,4 +98,3 @@ const styles = StyleSheet.create({
     fontSize: 16,
   },
 });
-
